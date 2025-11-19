@@ -1,0 +1,2 @@
+# VBA_CustomResult
+VBAでRust風なResult型を実装
